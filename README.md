@@ -27,8 +27,8 @@ I work at the intersection of:
 
 ## Featured Projects
 
-- [`galadyas_terminal`](https://github.com/98-Anas/galadyas)
-- [`galadyas_visionary`](https://github.com/98-Anas/galadyas)
+- [`galadyas_terminal`](https://github.com/98-Anas/galadyas_terminal)
+- [`galadyas_visionary`](https://github.com/98-Anas/galadyas_visionary)
 
 ## Portfolio
 
